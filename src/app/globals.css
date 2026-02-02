@@ -1,0 +1,80 @@
+:root {
+  /* Кольори з логотипу */
+  --bg-dark: #1a1a2e;       /* Глибокий темний (волосся) */
+  --bg-card: #16213e;       /* Трохи світліший для карток */
+  --text-main: #ffffff;     /* Білий текст */
+  --accent-yellow: #f1c40f; /* Жовтий (кімоно) */
+  --accent-orange: #e67e22; /* Помаранчевий (фон) */
+  --accent-red: #e74c3c;    /* Червоний (квіти/очі) */
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  /* Градієнтний фон у стилі нічного неба */
+  background: linear-gradient(135deg, #0f0c29, #1a1a2e, #24243e);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* Посилання */
+a {
+  color: var(--accent-yellow);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+a:hover {
+  color: var(--accent-orange);
+  text-shadow: 0 0 10px rgba(241, 196, 15, 0.5);
+}
+
+/* Поля вводу (Input) */
+input, select, textarea {
+  background: rgba(255, 255, 255, 0.1); /* Напівпрозорий */
+  border: 1px solid #4b4b6e;
+  color: white;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent-yellow);
+  box-shadow: 0 0 8px rgba(241, 196, 15, 0.4);
+}
+
+/* Кнопки з градієнтом (як на лого) */
+button {
+  background: linear-gradient(45deg, var(--accent-orange), var(--accent-red));
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Заголовки */
+h1, h2, h3 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0px #000;
+}
